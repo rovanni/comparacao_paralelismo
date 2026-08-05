@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Project build output (g++/cl compiled binary)
+comparacao_paralelismo/comparacao_paralelismo.exe
